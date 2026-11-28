@@ -5,4 +5,4 @@
 #define va_end   __builtin_va_end
 #define va_arg   __builtin_va_arg
 
-void printf(const char *fmt, ...)
+void printf(const char *fmt, ...);
